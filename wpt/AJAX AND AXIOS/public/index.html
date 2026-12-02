@@ -1,0 +1,118 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AJAX and Axios</title>
+
+    <!-- Axios CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+
+    <style>
+        body { font-family: Arial; padding: 20px; }
+        button { padding: 10px; margin: 5px; cursor: pointer; }
+        table { border-collapse: collapse; width: 100%; margin-top: 20px; }
+        th, td { border: 1px solid black; padding: 12px; text-align: left; }
+        th { background: #ddd; }
+    </style>
+</head>
+
+<body>
+
+    <h1>Book Records - AJAX & Axios</h1>
+
+    <button onclick="loadXHR()">Load using XHR</button>
+    <button onclick="loadFetch()">Load using Fetch</button>
+    <button onclick="loadAsync()">Load using Async/Await</button>
+    <button onclick="loadAxios()">Load using Axios</button>
+
+    <p id="status"></p>
+
+    <table>
+        <thead>
+            <tr>
+                <th>ID</th>
+                <th>Name</th>
+                <th>Author</th>
+                <th>Price</th>
+                <th>Book Type</th>
+            </tr>
+        </thead>
+        <tbody id="bookData"></tbody>
+    </table>
+
+    <script>
+        const API = "/api/books";
+
+        function displayBooks(books) {
+            const tbody = document.getElementById("bookData");
+
+            tbody.innerHTML = books.map(book => `
+                <tr>
+                    <td>${book.id}</td>
+                    <td>${book.name}</td>
+                    <td>${book.author}</td>
+                    <td>₹${book.price}</td>
+                    <td>${book.booktype}</td>
+                </tr>
+            `).join("");
+
+            document.getElementById("status").innerText =
+                `${books.length} books loaded successfully`;
+        }
+
+        // 1. XMLHttpRequest
+        function loadXHR() {
+            const xhr = new XMLHttpRequest();
+
+            xhr.open("GET", API, true);
+
+            xhr.onload = function () {
+                if (xhr.status === 200) {
+                    const books = JSON.parse(xhr.responseText);
+                    displayBooks(books);
+                }
+            };
+
+            xhr.onerror = () => alert("XHR request failed");
+
+            xhr.send();
+        }
+
+        // 2. Fetch using then and catch
+        function loadFetch() {
+            fetch(API)
+                .then(response => {
+                    if (!response.ok) throw new Error("HTTP error");
+                    return response.json();
+                })
+                .then(books => displayBooks(books))
+                .catch(error => console.error(error));
+        }
+
+        // 3. Fetch using async-await
+        async function loadAsync() {
+            try {
+                const response = await fetch(API);
+
+                if (!response.ok) throw new Error("HTTP error");
+
+                const books = await response.json();
+                displayBooks(books);
+
+            } catch (error) {
+                console.error(error);
+            }
+        }
+
+        // 4. Axios
+        function loadAxios() {
+            axios.get(API)
+                .then(response => displayBooks(response.data))
+                .catch(error => console.error(error));
+        }
+    </script>
+
+</body>
+</html>

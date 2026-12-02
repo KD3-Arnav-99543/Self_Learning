@@ -1,0 +1,64 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Responsive Navbar</title>
+    <link rel="stylesheet" href="./dist/output.css">
+</head>
+
+<body class="bg-base-200">
+
+    <!-- Navbar -->
+    <div class="navbar bg-primary text-primary-content shadow-lg">
+
+        <!-- Logo -->
+        <div class="navbar-start">
+            <a class="btn btn-ghost text-xl">MyShop</a>
+        </div>
+
+        <!-- Desktop Links -->
+        <div class="navbar-center hidden md:flex">
+            <ul class="menu menu-horizontal px-1">
+                <li><a href="#">Home</a></li>
+                <li><a href="#">Products</a></li>
+                <li><a href="#">About</a></li>
+                <li><a href="#">Contact</a></li>
+            </ul>
+        </div>
+
+        <!-- Right Side -->
+        <div class="navbar-end">
+
+            <a class="btn btn-secondary hidden sm:inline-flex">
+                Login
+            </a>
+
+            <!-- Mobile Menu -->
+            <div class="dropdown dropdown-end md:hidden">
+                <button tabindex="0" class="btn btn-ghost text-xl">
+                    ☰
+                </button>
+
+                <ul tabindex="0"
+                    class="menu dropdown-content bg-base-100 text-base-content rounded-box z-10 mt-3 w-52 p-2 shadow">
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#">Products</a></li>
+                    <li><a href="#">About</a></li>
+                    <li><a href="#">Contact</a></li>
+                    <li><a href="./index.html">Login</a></li>
+                </ul>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- Main Content -->
+    <div class="text-center mt-20">
+        <h1 class="text-4xl font-bold">Welcome to MyShop</h1>
+        <p class="mt-4">Explore our latest products.</p>
+    </div>
+
+</body>
+</html>

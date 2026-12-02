@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Book Details</title>
+</head>
+<body>
+
+    <h1>Book Details Form</h1>
+
+    <form id="bookForm">
+        <label>Book ID:</label>
+        <input type="text" id="bookId" required>
+        <br><br>
+
+        <label>Book Name:</label>
+        <input type="text" id="bookName" required>
+        <br><br>
+
+        <label>Author:</label>
+        <input type="text" id="author" required>
+        <br><br>
+
+        <label>Price:</label>
+        <input type="number" id="price" required>
+        <br><br>
+
+        <label>Book Type:</label>
+        <select id="bookType" required>
+            <option value="">Select Type</option>
+            <option>Fiction</option>
+            <option>Non-Fiction</option>
+            <option>Technical</option>
+            <option>Academic</option>
+        </select>
+        <br><br>
+
+        <button type="submit">Add Book</button>
+    </form>
+
+    <br>
+
+    <h2>Book List</h2>
+
+    <table border="1" cellpadding="10" id="bookTable">
+        <thead>
+            <tr>
+                <th>ID</th>
+                <th>Name</th>
+                <th>Author</th>
+                <th>Price</th>
+                <th>Book Type</th>
+            </tr>
+        </thead>
+
+        <tbody id="tableBody">
+        </tbody>
+    </table>
+
+    <script>
+        const form = document.getElementById("bookForm");
+        const tableBody = document.getElementById("tableBody");
+
+        form.addEventListener("submit", function(event) {
+
+            // Prevent page reload
+            event.preventDefault();
+
+            // Get values from input fields
+            let id = document.getElementById("bookId").value;
+            let name = document.getElementById("bookName").value;
+            let author = document.getElementById("author").value;
+            let price = document.getElementById("price").value;
+            let bookType = document.getElementById("bookType").value;
+
+            // Create a new table row
+            let row = document.createElement("tr");
+
+            // Create table cells
+            row.innerHTML = `
+                <td>${id}</td>
+                <td>${name}</td>
+                <td>${author}</td>
+                <td>${price}</td>
+                <td>${bookType}</td>
+            `;
+
+            // Add row to table
+            tableBody.appendChild(row);
+
+            // Clear form after submission
+            form.reset();
+        });
+    </script>
+
+</body>
+</html>
