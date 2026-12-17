@@ -1,0 +1,38 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\CDAC\\Personal_data\\Self_learning\\dotnet\\Solution5\\ProductInventorySystem\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{33C3AA8A-65C9-650C-6AE9-8362D5D423DD}|ProductInventorySystem\\ProductInventorySystem.csproj|d:\\cdac\\personal_data\\self_learning\\dotnet\\solution5\\productinventorysystem\\productinventorysystem\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{33C3AA8A-65C9-650C-6AE9-8362D5D423DD}|ProductInventorySystem\\ProductInventorySystem.csproj|solutionrelative:productinventorysystem\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\CDAC\\Personal_data\\Self_learning\\dotnet\\Solution5\\ProductInventorySystem\\ProductInventorySystem\\Program.cs",
+              "RelativeDocumentMoniker": "ProductInventorySystem\\Program.cs",
+              "ToolTip": "D:\\CDAC\\Personal_data\\Self_learning\\dotnet\\Solution5\\ProductInventorySystem\\ProductInventorySystem\\Program.cs",
+              "RelativeToolTip": "ProductInventorySystem\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-17T10:11:25.057Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

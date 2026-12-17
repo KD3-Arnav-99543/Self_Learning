@@ -1,0 +1,17 @@
+D:\CDAC\Personal_data\Self_learning\dotnet\Solution4\ak\catch\bin\Debug\net10.0\catch.exe
+D:\CDAC\Personal_data\Self_learning\dotnet\Solution4\ak\catch\bin\Debug\net10.0\catch.deps.json
+D:\CDAC\Personal_data\Self_learning\dotnet\Solution4\ak\catch\bin\Debug\net10.0\catch.runtimeconfig.json
+D:\CDAC\Personal_data\Self_learning\dotnet\Solution4\ak\catch\bin\Debug\net10.0\catch.runtimeconfig.dev.json
+D:\CDAC\Personal_data\Self_learning\dotnet\Solution4\ak\catch\bin\Debug\net10.0\catch.dll
+D:\CDAC\Personal_data\Self_learning\dotnet\Solution4\ak\catch\bin\Debug\net10.0\catch.pdb
+D:\CDAC\Personal_data\Self_learning\dotnet\Solution4\ak\catch\obj\Debug\net10.0\catch.GeneratedMSBuildEditorConfig.editorconfig
+D:\CDAC\Personal_data\Self_learning\dotnet\Solution4\ak\catch\obj\Debug\net10.0\catch.AssemblyInfoInputs.cache
+D:\CDAC\Personal_data\Self_learning\dotnet\Solution4\ak\catch\obj\Debug\net10.0\catch.AssemblyInfo.cs
+D:\CDAC\Personal_data\Self_learning\dotnet\Solution4\ak\catch\obj\Debug\net10.0\catch.csproj.CoreCompileInputs.cache
+D:\CDAC\Personal_data\Self_learning\dotnet\Solution4\ak\catch\obj\Debug\net10.0\catch.sourcelink.json
+D:\CDAC\Personal_data\Self_learning\dotnet\Solution4\ak\catch\obj\Debug\net10.0\catch.dll
+D:\CDAC\Personal_data\Self_learning\dotnet\Solution4\ak\catch\obj\Debug\net10.0\refint\catch.dll
+D:\CDAC\Personal_data\Self_learning\dotnet\Solution4\ak\catch\obj\Debug\net10.0\catch.pdb
+D:\CDAC\Personal_data\Self_learning\dotnet\Solution4\ak\catch\obj\Debug\net10.0\catch.genruntimeconfig.cache
+D:\CDAC\Personal_data\Self_learning\dotnet\Solution4\ak\catch\obj\Debug\net10.0\ref\catch.dll
+D:\CDAC\Personal_data\Self_learning\dotnet\Solution4\ak\catch\obj\Debug\net10.0\catch.csproj.Up2Date

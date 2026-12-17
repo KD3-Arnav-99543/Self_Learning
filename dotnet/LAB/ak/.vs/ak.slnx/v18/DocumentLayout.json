@@ -1,0 +1,108 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\CDAC\\Personal_data\\Self_learning\\dotnet\\LAB\\ak\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{2DD12490-0EA8-3423-EE6A-904C5E63F9BE}|LABMVC\\LABMVC.csproj|d:\\cdac\\personal_data\\self_learning\\dotnet\\lab\\ak\\labmvc\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2DD12490-0EA8-3423-EE6A-904C5E63F9BE}|LABMVC\\LABMVC.csproj|solutionrelative:labmvc\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2DD12490-0EA8-3423-EE6A-904C5E63F9BE}|LABMVC\\LABMVC.csproj|d:\\cdac\\personal_data\\self_learning\\dotnet\\lab\\ak\\labmvc\\views\\home\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2DD12490-0EA8-3423-EE6A-904C5E63F9BE}|LABMVC\\LABMVC.csproj|solutionrelative:labmvc\\views\\home\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2DD12490-0EA8-3423-EE6A-904C5E63F9BE}|LABMVC\\LABMVC.csproj|d:\\cdac\\personal_data\\self_learning\\dotnet\\lab\\ak\\labmvc\\models\\kdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2DD12490-0EA8-3423-EE6A-904C5E63F9BE}|LABMVC\\LABMVC.csproj|solutionrelative:labmvc\\models\\kdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2DD12490-0EA8-3423-EE6A-904C5E63F9BE}|LABMVC\\LABMVC.csproj|d:\\cdac\\personal_data\\self_learning\\dotnet\\lab\\ak\\labmvc\\views\\home\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2DD12490-0EA8-3423-EE6A-904C5E63F9BE}|LABMVC\\LABMVC.csproj|solutionrelative:labmvc\\views\\home\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2DD12490-0EA8-3423-EE6A-904C5E63F9BE}|LABMVC\\LABMVC.csproj|d:\\cdac\\personal_data\\self_learning\\dotnet\\lab\\ak\\labmvc\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2DD12490-0EA8-3423-EE6A-904C5E63F9BE}|LABMVC\\LABMVC.csproj|solutionrelative:labmvc\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "KdbContext.cs",
+              "DocumentMoniker": "D:\\CDAC\\Personal_data\\Self_learning\\dotnet\\LAB\\ak\\LABMVC\\Models\\KdbContext.cs",
+              "RelativeDocumentMoniker": "LABMVC\\Models\\KdbContext.cs",
+              "ToolTip": "D:\\CDAC\\Personal_data\\Self_learning\\dotnet\\LAB\\ak\\LABMVC\\Models\\KdbContext.cs",
+              "RelativeToolTip": "LABMVC\\Models\\KdbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACoAAABBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-16T07:27:48.871Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "D:\\CDAC\\Personal_data\\Self_learning\\dotnet\\LAB\\ak\\LABMVC\\Views\\Home\\Edit.cshtml",
+              "RelativeDocumentMoniker": "LABMVC\\Views\\Home\\Edit.cshtml",
+              "ToolTip": "D:\\CDAC\\Personal_data\\Self_learning\\dotnet\\LAB\\ak\\LABMVC\\Views\\Home\\Edit.cshtml",
+              "RelativeToolTip": "LABMVC\\Views\\Home\\Edit.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-15T12:10:08.893Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\CDAC\\Personal_data\\Self_learning\\dotnet\\LAB\\ak\\LABMVC\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "LABMVC\\Views\\Home\\Index.cshtml",
+              "ToolTip": "D:\\CDAC\\Personal_data\\Self_learning\\dotnet\\LAB\\ak\\LABMVC\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "LABMVC\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAALUAAAAAAAAAAAAAAL0AAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-15T12:06:26.842Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "D:\\CDAC\\Personal_data\\Self_learning\\dotnet\\LAB\\ak\\LABMVC\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "LABMVC\\Controllers\\HomeController.cs",
+              "ToolTip": "D:\\CDAC\\Personal_data\\Self_learning\\dotnet\\LAB\\ak\\LABMVC\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "LABMVC\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAqwCcAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-15T12:05:15.95Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "D:\\CDAC\\Personal_data\\Self_learning\\dotnet\\LAB\\ak\\LABMVC\\Views\\Home\\Create.cshtml",
+              "RelativeDocumentMoniker": "LABMVC\\Views\\Home\\Create.cshtml",
+              "ToolTip": "D:\\CDAC\\Personal_data\\Self_learning\\dotnet\\LAB\\ak\\LABMVC\\Views\\Home\\Create.cshtml",
+              "RelativeToolTip": "LABMVC\\Views\\Home\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACQAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-15T11:42:17.284Z",
+              "OwnerCaption": "%2"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

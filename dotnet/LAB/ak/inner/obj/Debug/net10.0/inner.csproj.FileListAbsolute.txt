@@ -1,0 +1,17 @@
+D:\CDAC\Personal_data\Self_learning\dotnet\Solution4\ak\inner\bin\Debug\net10.0\inner.exe
+D:\CDAC\Personal_data\Self_learning\dotnet\Solution4\ak\inner\bin\Debug\net10.0\inner.deps.json
+D:\CDAC\Personal_data\Self_learning\dotnet\Solution4\ak\inner\bin\Debug\net10.0\inner.runtimeconfig.json
+D:\CDAC\Personal_data\Self_learning\dotnet\Solution4\ak\inner\bin\Debug\net10.0\inner.runtimeconfig.dev.json
+D:\CDAC\Personal_data\Self_learning\dotnet\Solution4\ak\inner\bin\Debug\net10.0\inner.dll
+D:\CDAC\Personal_data\Self_learning\dotnet\Solution4\ak\inner\bin\Debug\net10.0\inner.pdb
+D:\CDAC\Personal_data\Self_learning\dotnet\Solution4\ak\inner\obj\Debug\net10.0\inner.GeneratedMSBuildEditorConfig.editorconfig
+D:\CDAC\Personal_data\Self_learning\dotnet\Solution4\ak\inner\obj\Debug\net10.0\inner.AssemblyInfoInputs.cache
+D:\CDAC\Personal_data\Self_learning\dotnet\Solution4\ak\inner\obj\Debug\net10.0\inner.AssemblyInfo.cs
+D:\CDAC\Personal_data\Self_learning\dotnet\Solution4\ak\inner\obj\Debug\net10.0\inner.csproj.CoreCompileInputs.cache
+D:\CDAC\Personal_data\Self_learning\dotnet\Solution4\ak\inner\obj\Debug\net10.0\inner.sourcelink.json
+D:\CDAC\Personal_data\Self_learning\dotnet\Solution4\ak\inner\obj\Debug\net10.0\inner.dll
+D:\CDAC\Personal_data\Self_learning\dotnet\Solution4\ak\inner\obj\Debug\net10.0\refint\inner.dll
+D:\CDAC\Personal_data\Self_learning\dotnet\Solution4\ak\inner\obj\Debug\net10.0\inner.pdb
+D:\CDAC\Personal_data\Self_learning\dotnet\Solution4\ak\inner\obj\Debug\net10.0\inner.genruntimeconfig.cache
+D:\CDAC\Personal_data\Self_learning\dotnet\Solution4\ak\inner\obj\Debug\net10.0\ref\inner.dll
+D:\CDAC\Personal_data\Self_learning\dotnet\Solution4\ak\inner\obj\Debug\net10.0\inner.csproj.Up2Date

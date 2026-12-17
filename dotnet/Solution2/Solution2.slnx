@@ -1,0 +1,8 @@
+<Solution>
+  <Project Path="Constructor/Constructor.csproj" Id="14c81e10-88b7-4a05-a318-d9aff97d5751" />
+  <Project Path="new/new.csproj" Id="cddaea20-b2c4-4c2f-8214-c3794b411bda" />
+  <Project Path="Ovveride/Ovveride.csproj" Id="85b58878-3256-47e2-b6d9-7fc4a9c40ebc" />
+  <Project Path="singleton pattern/singleton pattern.csproj" Id="76aa99dc-23d7-41df-b6e8-6c74aed10e3a" />
+  <Project Path="Student/Student.csproj" Id="02724223-0612-4972-94ff-90c8a301c410" />
+  <Project Path="template/template.csproj" Id="79115bbe-ea94-4f42-86ed-ab1f7bbf8b8d" />
+</Solution>

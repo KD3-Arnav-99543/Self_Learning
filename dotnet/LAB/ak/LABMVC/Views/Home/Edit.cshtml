@@ -1,0 +1,60 @@
+﻿<
+    <!DOCTYPE html>
+    <html>
+    <head>
+        <title>CREATE</title>
+        <link href="~/lib/bootstrap/dist/css/bootstrap.min.css" rel="stylesheet" />
+        <script src="~/lib/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+    </head>
+    <body class="container">
+        <h1>EDIT  RECORD</h1>
+        <hr>
+        <a class="btn btn-primary" href="/Home/Index">Back Home</a>
+       <hr />
+       <form action="/Home/AfterEdit" method="post">
+            <div class="table-responsive">
+                <table class="table table-bordered">
+
+                    <tbody>
+                        <tr>
+        
+                            <td colspan="2">
+                                <input type="hidden" name="Id" value="@Model.Id" />
+                            </td>
+                        </tr>
+                        
+                        <tr>
+                            <td>Name</td>
+                            <td>
+                                <input type="text" name="Name" value="@Model.Name" />
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>Address</td>
+                            <td>
+                                <input type="text" name="Address" value="@Model.Address" />
+                            </td>
+                        </tr>
+
+
+                        <tr>
+                            <td colspan="2">
+                                <button class="btn btn-success">Update Record</button>
+
+                            </td>
+                        </tr>
+
+
+                    </tbody>
+                    
+                   
+                </table>
+            </div>
+
+
+
+           </form>
+       
+    
+    </body>
+</html>

@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="demo1/demo1.csproj" />
+  <Project Path="demo2/demo2.csproj" Id="e56afa48-bd20-4576-a341-005da4e2b906" />
+  <Project Path="demo3/demo3.csproj" Id="36f1aa94-01f3-489e-b4ca-7c0d8567909c" />
+  <Project Path="demo4/demo4.csproj" Id="ba91ded3-892a-4257-af09-71e37d192cf5" />
+  <Project Path="demo5/demo5.csproj" Id="444426b0-982a-4e53-bdd8-61c9c5515a8c" />
+</Solution>

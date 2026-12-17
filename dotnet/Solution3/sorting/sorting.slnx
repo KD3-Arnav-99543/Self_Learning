@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="compare/compare.csproj" />
+  <Project Path="comparer/comparer.csproj" />
+  <Project Path="unique/unique.csproj" />
+</Solution>

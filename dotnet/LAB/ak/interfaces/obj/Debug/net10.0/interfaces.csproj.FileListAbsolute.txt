@@ -1,0 +1,17 @@
+D:\CDAC\Personal_data\Self_learning\dotnet\Solution4\ak\interfaces\bin\Debug\net10.0\interfaces.exe
+D:\CDAC\Personal_data\Self_learning\dotnet\Solution4\ak\interfaces\bin\Debug\net10.0\interfaces.deps.json
+D:\CDAC\Personal_data\Self_learning\dotnet\Solution4\ak\interfaces\bin\Debug\net10.0\interfaces.runtimeconfig.json
+D:\CDAC\Personal_data\Self_learning\dotnet\Solution4\ak\interfaces\bin\Debug\net10.0\interfaces.runtimeconfig.dev.json
+D:\CDAC\Personal_data\Self_learning\dotnet\Solution4\ak\interfaces\bin\Debug\net10.0\interfaces.dll
+D:\CDAC\Personal_data\Self_learning\dotnet\Solution4\ak\interfaces\bin\Debug\net10.0\interfaces.pdb
+D:\CDAC\Personal_data\Self_learning\dotnet\Solution4\ak\interfaces\obj\Debug\net10.0\interfaces.GeneratedMSBuildEditorConfig.editorconfig
+D:\CDAC\Personal_data\Self_learning\dotnet\Solution4\ak\interfaces\obj\Debug\net10.0\interfaces.AssemblyInfoInputs.cache
+D:\CDAC\Personal_data\Self_learning\dotnet\Solution4\ak\interfaces\obj\Debug\net10.0\interfaces.AssemblyInfo.cs
+D:\CDAC\Personal_data\Self_learning\dotnet\Solution4\ak\interfaces\obj\Debug\net10.0\interfaces.csproj.CoreCompileInputs.cache
+D:\CDAC\Personal_data\Self_learning\dotnet\Solution4\ak\interfaces\obj\Debug\net10.0\interfaces.sourcelink.json
+D:\CDAC\Personal_data\Self_learning\dotnet\Solution4\ak\interfaces\obj\Debug\net10.0\interfaces.dll
+D:\CDAC\Personal_data\Self_learning\dotnet\Solution4\ak\interfaces\obj\Debug\net10.0\refint\interfaces.dll
+D:\CDAC\Personal_data\Self_learning\dotnet\Solution4\ak\interfaces\obj\Debug\net10.0\interfaces.pdb
+D:\CDAC\Personal_data\Self_learning\dotnet\Solution4\ak\interfaces\obj\Debug\net10.0\interfaces.genruntimeconfig.cache
+D:\CDAC\Personal_data\Self_learning\dotnet\Solution4\ak\interfaces\obj\Debug\net10.0\ref\interfaces.dll
+D:\CDAC\Personal_data\Self_learning\dotnet\Solution4\ak\interfaces\obj\Debug\net10.0\interfaces.csproj.Up2Date

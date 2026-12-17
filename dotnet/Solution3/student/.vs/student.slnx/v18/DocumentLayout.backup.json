@@ -1,0 +1,38 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\CDAC\\Personal_data\\Self_learning\\dotnet\\Solution3\\student\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{931CC1D6-F380-4750-A459-D1EAF529758C}|cart\\cart.csproj|d:\\cdac\\personal_data\\self_learning\\dotnet\\solution3\\student\\cart\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{931CC1D6-F380-4750-A459-D1EAF529758C}|cart\\cart.csproj|solutionrelative:cart\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\CDAC\\Personal_data\\Self_learning\\dotnet\\Solution3\\student\\cart\\Program.cs",
+              "RelativeDocumentMoniker": "cart\\Program.cs",
+              "ToolTip": "D:\\CDAC\\Personal_data\\Self_learning\\dotnet\\Solution3\\student\\cart\\Program.cs*",
+              "RelativeToolTip": "cart\\Program.cs*",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAiwBAAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-13T16:35:37.643Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

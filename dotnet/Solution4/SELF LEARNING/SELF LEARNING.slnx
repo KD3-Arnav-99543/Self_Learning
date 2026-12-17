@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="CATCH/CATCH.csproj" />
+  <Project Path="EXCEPTION/EXCEPTION.csproj" />
+  <Project Path="inner/inner.csproj" />
+  <Project Path="interfaces'/interfaces'.csproj" />
+  <Project Path="ok/ok.csproj" />
+</Solution>

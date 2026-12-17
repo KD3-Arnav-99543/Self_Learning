@@ -1,0 +1,38 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\CDAC\\Personal_data\\Self_learning\\dotnet\\Solution1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{6D57BF60-C59B-2D7D-ED21-36C848A037D6}|ILInspection\\ILInspection.csproj|d:\\cdac\\personal_data\\self_learning\\dotnet\\solution1\\ilinspection\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D57BF60-C59B-2D7D-ED21-36C848A037D6}|ILInspection\\ILInspection.csproj|solutionrelative:ilinspection\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\CDAC\\Personal_data\\Self_learning\\dotnet\\Solution1\\ILInspection\\Program.cs",
+              "RelativeDocumentMoniker": "ILInspection\\Program.cs",
+              "ToolTip": "D:\\CDAC\\Personal_data\\Self_learning\\dotnet\\Solution1\\ILInspection\\Program.cs",
+              "RelativeToolTip": "ILInspection\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-11T10:00:40.046Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

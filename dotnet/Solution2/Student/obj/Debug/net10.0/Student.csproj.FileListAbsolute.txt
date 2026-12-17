@@ -1,0 +1,5 @@
+D:\CDAC\Personal_data\Self_learning\dotnet\Solution2\Student\obj\Debug\net10.0\Student.GeneratedMSBuildEditorConfig.editorconfig
+D:\CDAC\Personal_data\Self_learning\dotnet\Solution2\Student\obj\Debug\net10.0\Student.AssemblyInfoInputs.cache
+D:\CDAC\Personal_data\Self_learning\dotnet\Solution2\Student\obj\Debug\net10.0\Student.AssemblyInfo.cs
+D:\CDAC\Personal_data\Self_learning\dotnet\Solution2\Student\obj\Debug\net10.0\Student.csproj.CoreCompileInputs.cache
+D:\CDAC\Personal_data\Self_learning\dotnet\Solution2\Student\obj\Debug\net10.0\Student.sourcelink.json
