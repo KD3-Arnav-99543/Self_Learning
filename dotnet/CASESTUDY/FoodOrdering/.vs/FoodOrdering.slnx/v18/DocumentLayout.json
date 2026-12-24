@@ -1,0 +1,110 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\CDAC\\Personal_data\\Self_learning\\dotnet\\CASESTUDY\\FoodOrdering\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{5469CE12-A76B-37CC-C9DC-247BA73EA41B}|FoodOrdering\\FoodOrdering.csproj|d:\\cdac\\personal_data\\self_learning\\dotnet\\casestudy\\foodordering\\foodordering\\models\\orderdetail.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5469CE12-A76B-37CC-C9DC-247BA73EA41B}|FoodOrdering\\FoodOrdering.csproj|solutionrelative:foodordering\\models\\orderdetail.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5469CE12-A76B-37CC-C9DC-247BA73EA41B}|FoodOrdering\\FoodOrdering.csproj|d:\\cdac\\personal_data\\self_learning\\dotnet\\casestudy\\foodordering\\foodordering\\models\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5469CE12-A76B-37CC-C9DC-247BA73EA41B}|FoodOrdering\\FoodOrdering.csproj|solutionrelative:foodordering\\models\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5469CE12-A76B-37CC-C9DC-247BA73EA41B}|FoodOrdering\\FoodOrdering.csproj|d:\\cdac\\personal_data\\self_learning\\dotnet\\casestudy\\foodordering\\foodordering\\models\\food.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5469CE12-A76B-37CC-C9DC-247BA73EA41B}|FoodOrdering\\FoodOrdering.csproj|solutionrelative:foodordering\\models\\food.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5469CE12-A76B-37CC-C9DC-247BA73EA41B}|FoodOrdering\\FoodOrdering.csproj|d:\\cdac\\personal_data\\self_learning\\dotnet\\casestudy\\foodordering\\foodordering\\models\\resulthelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5469CE12-A76B-37CC-C9DC-247BA73EA41B}|FoodOrdering\\FoodOrdering.csproj|solutionrelative:foodordering\\models\\resulthelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5469CE12-A76B-37CC-C9DC-247BA73EA41B}|FoodOrdering\\FoodOrdering.csproj|d:\\cdac\\personal_data\\self_learning\\dotnet\\casestudy\\foodordering\\foodordering\\models\\apiresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5469CE12-A76B-37CC-C9DC-247BA73EA41B}|FoodOrdering\\FoodOrdering.csproj|solutionrelative:foodordering\\models\\apiresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "OrderDetail.cs",
+              "DocumentMoniker": "D:\\CDAC\\Personal_data\\Self_learning\\dotnet\\CASESTUDY\\FoodOrdering\\FoodOrdering\\Models\\OrderDetail.cs",
+              "RelativeDocumentMoniker": "FoodOrdering\\Models\\OrderDetail.cs",
+              "ToolTip": "D:\\CDAC\\Personal_data\\Self_learning\\dotnet\\CASESTUDY\\FoodOrdering\\FoodOrdering\\Models\\OrderDetail.cs",
+              "RelativeToolTip": "FoodOrdering\\Models\\OrderDetail.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-24T18:38:56.536Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Order.cs",
+              "DocumentMoniker": "D:\\CDAC\\Personal_data\\Self_learning\\dotnet\\CASESTUDY\\FoodOrdering\\FoodOrdering\\Models\\Order.cs",
+              "RelativeDocumentMoniker": "FoodOrdering\\Models\\Order.cs",
+              "ToolTip": "D:\\CDAC\\Personal_data\\Self_learning\\dotnet\\CASESTUDY\\FoodOrdering\\FoodOrdering\\Models\\Order.cs",
+              "RelativeToolTip": "FoodOrdering\\Models\\Order.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-24T18:38:51.295Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Food.cs",
+              "DocumentMoniker": "D:\\CDAC\\Personal_data\\Self_learning\\dotnet\\CASESTUDY\\FoodOrdering\\FoodOrdering\\Models\\Food.cs",
+              "RelativeDocumentMoniker": "FoodOrdering\\Models\\Food.cs",
+              "ToolTip": "D:\\CDAC\\Personal_data\\Self_learning\\dotnet\\CASESTUDY\\FoodOrdering\\FoodOrdering\\Models\\Food.cs",
+              "RelativeToolTip": "FoodOrdering\\Models\\Food.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-24T18:38:47.021Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ResultHelper.cs",
+              "DocumentMoniker": "D:\\CDAC\\Personal_data\\Self_learning\\dotnet\\CASESTUDY\\FoodOrdering\\FoodOrdering\\Models\\ResultHelper.cs",
+              "RelativeDocumentMoniker": "FoodOrdering\\Models\\ResultHelper.cs",
+              "ToolTip": "D:\\CDAC\\Personal_data\\Self_learning\\dotnet\\CASESTUDY\\FoodOrdering\\FoodOrdering\\Models\\ResultHelper.cs",
+              "RelativeToolTip": "FoodOrdering\\Models\\ResultHelper.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-24T18:38:11.518Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ApiResult.cs",
+              "DocumentMoniker": "D:\\CDAC\\Personal_data\\Self_learning\\dotnet\\CASESTUDY\\FoodOrdering\\FoodOrdering\\Models\\ApiResult.cs",
+              "RelativeDocumentMoniker": "FoodOrdering\\Models\\ApiResult.cs",
+              "ToolTip": "D:\\CDAC\\Personal_data\\Self_learning\\dotnet\\CASESTUDY\\FoodOrdering\\FoodOrdering\\Models\\ApiResult.cs",
+              "RelativeToolTip": "FoodOrdering\\Models\\ApiResult.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-24T18:37:59.075Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
